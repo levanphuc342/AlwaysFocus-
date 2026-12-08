@@ -50,7 +50,7 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
 
         try {
-            prefs = getSharedPreferences(PREF_NAME, Context.MODE_WORLD_READABLE);
+            prefs = getSharedPreferences(PREF_NAME, 1);
         } catch (SecurityException e) {
             Toast.makeText(this, "Vui lòng kích hoạt module trong LSPosed trước rồi mở lại app!", Toast.LENGTH_LONG).show();
             prefs = getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE);
